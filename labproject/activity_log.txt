@@ -1,0 +1,27 @@
+[2026-08-26 11:28:59] Registered patient ID=1001 Name=Mahfuzur Rahman
+[2026-08-26 11:28:59] Saved 1 patients to patients.txt
+[2026-08-26 11:28:59] Saved 0 appointments to appointments.txt
+[2026-08-26 11:29:48] Registered patient ID=1002 Name=Abdullah Khalid Ridoy
+[2026-08-26 11:29:48] Saved 2 patients to patients.txt
+[2026-08-26 11:29:48] Saved 0 appointments to appointments.txt
+[2026-08-26 11:29:58] Loaded 2 patients from patients.txt
+[2026-08-26 11:29:58] Loaded 0 appointments from appointments.txt
+[2026-08-26 11:31:03] Saved 2 patients to patients.txt
+[2026-08-26 11:31:03] Saved 0 appointments to appointments.txt
+[2026-08-26 11:31:37] Booked appointment ID=5001 for patient 1001 (emergency=False)
+[2026-08-26 11:31:37] Saved 2 patients to patients.txt
+[2026-08-26 11:31:37] Saved 1 appointments to appointments.txt
+[2026-08-26 11:36:10] Loaded 2 patients from patients.txt
+[2026-08-26 11:36:10] Loaded 1 appointments from appointments.txt
+[2026-08-27 00:05:30] Loaded 2 patients from patients.txt
+[2026-08-27 00:05:30] Loaded 1 appointments from appointments.txt
+[2026-08-27 00:06:07] Registered patient ID=1003 Name=Lafitul Islam lizon
+[2026-08-27 00:06:07] Saved 3 patients to patients.txt
+[2026-08-27 00:06:07] Saved 1 appointments to appointments.txt
+[2026-08-27 00:09:23] Loaded 3 patients from patients.txt
+[2026-08-27 00:09:23] Loaded 1 appointments from appointments.txt
+[2026-08-27 00:09:38] Loaded 3 patients from patients.txt
+[2026-08-27 00:09:38] Loaded 1 appointments from appointments.txt
+[2026-08-27 00:10:09] Booked appointment ID=5002 for patient 1003 (emergency=False)
+[2026-08-27 00:10:09] Saved 3 patients to patients.txt
+[2026-08-27 00:10:09] Saved 2 appointments to appointments.txt
